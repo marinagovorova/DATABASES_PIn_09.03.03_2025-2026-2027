@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Продукция пищевая_схема_2" id="395D4D49-BA59-4FC5-4721-519489AECE51" version="3.5">
+<createdBy>cubelime</createdBy>
+<createdTime>2026-11-12 14:06:41 UTC</createdTime>
+<ownerDesignName>Продукция пищевая_схема_2</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>395D4D49-BA59-4FC5-4721-519489AECE51</designId>
+</OSDM_Design>
